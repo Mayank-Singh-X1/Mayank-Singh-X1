@@ -27,7 +27,6 @@ Status: Learning...
 
 <!-- ================= CODING GIF ================= -->
 
-<h2 align="center">root@mayank:~# coding_mode</h2>
 
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDhsbG5od3FubDIyNHh1YXRwaW9rNXgxejhtOGd3Z2wyeWJyYzBteCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5Zesu5VPNGJlm/giphy.gif" width="450" alt="Coding animation" />
