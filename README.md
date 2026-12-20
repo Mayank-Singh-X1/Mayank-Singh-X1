@@ -3,7 +3,7 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:001a0d,100:00cc66&height=220&section=header&text=MAYANK%20SINGH&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Welcome%20to%20my%20digital%20workspace&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:001a0d,100:00cc66&height=220&section=header&text=MAYANK%20SINGH&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20|%20Software%20Developer&descAlignY=58&descSize=16" width="100%" />
 </p>
 
 <!-- ================= TYPING ================= -->
@@ -14,7 +14,7 @@
 
 <!-- ================= ABOUT ================= -->
 
-<h2 align="center">root@mayank:~# whoami</h2>
+<h2 align="center">root@mayank:~#</h2>
 
 ```bash
 Name: Mayank Singh
@@ -22,7 +22,7 @@ Role: CSE Student / Developer
 Interests: Artificial Intelligence, LLMs, Software Development
 Currently Learning: Local LLMs, Ollama, AI Engineering
 Goal: Build useful things and become a better engineer.
-Status: Always Learning...
+Status: Learning...
 ```
 
 <!-- ================= CODING GIF ================= -->
